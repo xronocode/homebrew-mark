@@ -1,6 +1,6 @@
 cask "mark" do
-  version "2.8.2"
-  sha256 "b8cd40863b2a0c421afec03a6c474b1987469f48597f8c40ce6d0a8634df1f5e"
+  version "2.9.0"
+  sha256 "094adc85e4eceb628baae39ad82629bd25a4bb7f536a487fe1010dcf7e1cd493"
 
   url "https://github.com/xronocode/mark/releases/download/v#{version}/Mark_#{version}_aarch64.dmg"
   name "Mark"
