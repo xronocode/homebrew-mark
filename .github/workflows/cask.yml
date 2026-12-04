@@ -42,6 +42,7 @@ jobs:
         run: |
           set -euo pipefail
           brew tap --custom-remote xronocode/mark "$GITHUB_WORKSPACE"
+          brew trust --cask xronocode/mark/mark
           brew style Casks/mark.rb
           # The tap intentionally owns the `mark` cask while homebrew/core owns
           # an unrelated `mark` formula. Keep every other strict/online audit.
