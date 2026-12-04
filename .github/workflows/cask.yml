@@ -23,7 +23,7 @@ concurrency:
 jobs:
   validate:
     name: cask/validate
-    runs-on: macos-14
+    runs-on: macos-15
     timeout-minutes: 20
     steps:
       - name: checkout exact candidate
